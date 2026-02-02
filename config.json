@@ -1,0 +1,23 @@
+{
+    "log_level": "INFO",
+    "dry_run": false,
+    "ignore_extensions": [
+        ".tmp",
+        ".crdownload",
+        ".part"
+    ],
+    "custom_rules": [
+        {
+            "folder_name": "Design",
+            "extensions": [".psd", ".ai", ".sketch", ".fig"]
+        },
+        {
+            "folder_name": "Databases",
+            "extensions": [".db", ".sql", ".sqlite"]
+        },
+        {
+           "folder_name": "Spreadsheets",
+           "extensions": [".xlsx", ".csv"]
+       }
+    ]
+}
